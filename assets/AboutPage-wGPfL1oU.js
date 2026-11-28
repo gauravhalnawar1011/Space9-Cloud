@@ -5,7 +5,7 @@ import {a4 as h, H as b, q as u} from "./vendor-lucide-OsCWqxzU.js";
 import "./vendor-supabase-2rm18Nxb.js";
 const f = [{
     title: "Practicality First",
-    description: "Decabyte focuses on what actually happens in production, not just theoretical concepts.",
+    description: "Space9 focuses on what actually happens in production, not just theoretical concepts.",
     icon: h
 }, {
     title: "Expert Mentorship",
@@ -13,7 +13,7 @@ const f = [{
     icon: b
 }, {
     title: "Integrity & Ethics",
-    description: "Decabyte believes in transparent learning and building responsible technology practices.",
+    description: "Space9 believes in transparent learning and building responsible technology practices.",
     icon: u
 }];
 function w() {
@@ -62,7 +62,7 @@ function w() {
                                     delay: .2
                                 },
                                 className: "text-lg text-db-muted leading-relaxed max-w-xl",
-                                children: "Decabyte was founded in 2024 to tackle the growing skills gap in Cloud, Cyber Security, and DevOps. We don't just teach concepts; we build job-ready IT professionals."
+                                children: "Space9 was founded in 2024 to tackle the growing skills gap in Cloud, Cyber Security, and DevOps. We don't just teach concepts; we build job-ready IT professionals."
                             })]
                         }), e.jsxs(a.div, {
                             initial: {
@@ -82,7 +82,7 @@ function w() {
                             },
                             className: "relative rounded-2xl overflow-hidden border border-white/[0.06]",
                             children: [e.jsx("img", {
-                                src: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&q=80&w=800",
+                                src: "https://media.istockphoto.com/id/1425540960/photo/group-friend-watching-funny-video-online-happy-and-fun-friends-using-laptop-together-in-office.jpg?s=612x612&w=0&k=20&c=WaUMESlz3DvrhGOmxd58Qlx1LnhwGoLn8QGa-Qq31Ic=",
                                 className: "w-full aspect-video object-cover",
                                 alt: "Team working",
                                 loading: "lazy"
@@ -109,7 +109,7 @@ function w() {
                             },
                             className: "lg:w-1/2 relative rounded-2xl overflow-hidden border border-white/[0.06]",
                             children: e.jsx("img", {
-                                src: "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&q=80&w=600",
+                                src: "https://plus.unsplash.com/premium_photo-1661511790813-3a89374075af?q=80&w=872&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
                                 className: "w-full aspect-square object-cover",
                                 alt: "Our Office",
                                 loading: "lazy"
@@ -135,7 +135,7 @@ function w() {
                                     children: "Our founders realized that while there were many training platforms, few actually prepared engineers for the specific demands of enterprise IT roles."
                                 }), e.jsx("p", {
                                     className: "font-semibold text-db-text",
-                                    children: "Today, Decabyte is a launchpad for careers in Cloud, Security, AI DevOps and more."
+                                    children: "Today,Space9 is a launchpad for careers in Cloud, Security, AI DevOps and more."
                                 })]
                             })]
                         })]

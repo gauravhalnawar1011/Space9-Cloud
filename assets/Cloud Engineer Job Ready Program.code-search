@@ -1,0 +1,25 @@
+# Query: Cloud engineer job ready program
+# ContextLines: 1
+
+9 results - 3 files
+
+assets\index-BuW3eo45.js:
+  13          }
+  14: ⟪ 98034 characters skipped ⟫",items:["Splunk Log Monitoring","Wireshark Traffic Analysis","Linux Log Investigation","Burp Suite Web Security Testing","Real SOC Attack Simulations"],color:"red"}]},{id:"jrp-cloud-engineer",title:"Cloud Engineer Job Ready Program",category:"Job Ready Programs",description:"This program goes beyond concepts, immersing you in real cloud engineering workflows, live deployments, and production-grade infrastructure environments.",icon:On,image:"/images/Job Ready Program/Cloud Engineer Job Ready Program_,jpg_,jpg",syllabusUrl:"/pdfs/Job Ready Program/Cloud Engineer Job Ready Program_,jpg_,jpg_,jpg_20260608_174904_0000.pdf",learningTools:["AWS (EC2, S3, IAM, VPC)","Microsoft Azure","Google Cloud Platform (GCP)","Terraform","Docker","Kubernetes","Git & GitHub","Jenkins","Linux"],benefits:["Live 1-on-1 Personalized Training","Industry Tools Implementation","Job-Oriented Curriculum","Globally Recognized Certifications Support","3 Months Job Application Support","Resume, LinkedIn & Interview Preparation"],projects:[{title:"AWS EC2 – Cloud Server Deployment",description:"Launch and manage virtual servers, configure security groups, and deploy applications.",icon:Ue},{title:"AWS S3 – Storage & Backup Management",description:"Work with scalable cloud storage, manage data, and implement backup solutions.",icon:lt},{title:"CI/CD Pipeline – Automation Deployment",description:"Build pipelines using GitHub Actions / Jenkins for automated deployment.",icon:Te},{title:"Infrastructure as Code – Terraform",description:"Provision and manage infrastr
+  15  `).filter(s=>s),o=Math.min(...r.map(s=>s.length-s.trimStart().length)),i=r.map(s=>s.slice(o)).map(s=>" ".repeat(this.indent*2)+s);for(const s of i)this.content.push(s)}compile(){const t=Function,n=(this==null?void 0:this.content)??[""];return new t(...Object.keys(this.closed),`return function (${this.args.join(", ")}) {
+
+assets\index-BuW3eo45.js.backup:
+  13          }
+  14: ⟪ 98034 characters skipped ⟫",items:["Splunk Log Monitoring","Wireshark Traffic Analysis","Linux Log Investigation","Burp Suite Web Security Testing","Real SOC Attack Simulations"],color:"red"}]},{id:"jrp-cloud-engineer",title:"Cloud Engineer Job Ready Program_,jpg_,jpg_,jpg",category:"Job Ready Programs",description:"This program goes beyond concepts, immersing you in real cloud engineering workflows, live deployments, and production-grade infrastructure environments.",icon:On,image:"/images/Job Ready Program/Cloud Engineer Job Ready Program_,jpg_,jpg",syllabusUrl:"/pdfs/Job Ready Program/Cloud Engineer Job Ready Program_,jpg_20260608_174904_0000.pdf",learningTools:["AWS (EC2, S3, IAM, VPC)","Microsoft Azure","Google Cloud Platform (GCP)","Terraform","Docker","Kubernetes","Git & GitHub","Jenkins","Linux"],benefits:["Live 1-on-1 Personalized Training","Industry Tools Implementation","Job-Oriented Curriculum","Globally Recognized Certifications Support","3 Months Job Application Support","Resume, LinkedIn & Interview Preparation"],projects:[{title:"AWS EC2 – Cloud Server Deployment",description:"Launch and manage virtual servers, configure security groups, and deploy applications.",icon:Ue},{title:"AWS S3 – Storage & Backup Management",description:"Work with scalable cloud storage, manage data, and implement backup solutions.",icon:lt},{title:"CI/CD Pipeline – Automation Deployment",description:"Build pipelines using GitHub Actions / Jenkins for automated deployment.",icon:Te},{title:"Infrastructure as Code – Terraform",description:"Provision and manage infrastructure usi
+  15  `).filter(s=>s),o=Math.min(...r.map(s=>s.length-s.trimStart().length)),i=r.map(s=>s.slice(o)).map(s=>" ".repeat(this.indent*2)+s);for(const s of i)this.content.push(s)}compile(){const t=Function,n=(this==null?void 0:this.content)??[""];return new t(...Object.keys(this.closed),`return function (${this.args.join(", ")}) {
+
+assets\index-formatted.js:
+  6855        id: "jrp-cloud-engineer",
+  6856:       title: "Cloud Engineer Job Ready Program",
+  6857        category: "Job Ready Programs",
+
+  6860        icon: On,
+  6861:       image: "/images/Job Ready Program/Cloud Engineer Job Ready Program_.jpg",
+  6862        syllabusUrl:
+  6863:         "/pdfs/Job Ready Program/Cloud Engineer Job Ready Program_20260608_174904_0000.pdf",
+  6864        learningTools: [

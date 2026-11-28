@@ -162,7 +162,7 @@ import {
     fetch(o.href, i);
   }
 })();
-const oi = "/assets/logoNav-1geMMrzP.png",
+const oi = "/assets/logoNav-1geMMrzP.jpg",
   wf = "modulepreload",
   xf = function (e) {
     return "/" + e;
@@ -1654,10 +1654,10 @@ function Lf() {
     ],
   });
 }
-const zf = "/assets/session1-B9hvkLi3.jpeg",
-  Ff = "/assets/session2-B5GZlcut.jpeg",
-  Bf = "/assets/session3-7QGbxuzT.jpeg",
-  Vf = "/assets/session4-BUlhmwE8.jpeg",
+const zf = "/assets/session1-B9hvkLi3.webp",
+  Ff = "/assets/session2-B5GZlcut.webp",
+  Bf = "/assets/session3-7QGbxuzT.webp",
+  Vf = "/assets/session4-BUlhmwE8.webp",
   $f = [
     { src: zf, label: "Session 01", title: "Live mentorship" },
     { src: Ff, label: "Session 02", title: "Project-based learning" },
@@ -1741,7 +1741,7 @@ function Wf() {
     ],
   });
 }
-const Uf = "/assets/discover-tech-careers-D2AC6MCQ.jpg";
+const Uf = "/assets/discover-tech-careers-D2AC6MCQ.webp";
 function Hf() {
   return l.jsx("section", {
     className: "py-8 sm:py-12 md:py-16 bg-white relative overflow-hidden",
@@ -1921,15 +1921,15 @@ function Hf() {
     }),
   });
 }
-const Gf = "/assets/review1-uMqQfu0V.jpeg",
-  Zf = "/assets/review2-DuIxFPoo.jpeg",
-  Jf = "/assets/review3-C3cmTrel.jpeg",
-  Kf = "/assets/review4-Cu_Edg2l.jpeg",
-  qf = "/assets/review5-p9AvfK6E.jpeg",
+const Gf = "/assets/review1-uMqQfu0V.png",
+  Zf = "/assets/review2-DuIxFPoo.png",
+  Jf = "/assets/review3-C3cmTrel.png",
+  Kf = "/assets/review4-Cu_Edg2l.png",
+  qf = "/assets/review5-p9AvfK6E.png",
   Yf = [
     {
       id: "1",
-      name: "Timothy Ugo",
+      name: "Rishabh Kulkarni",
       role: "GRC Professional",
       quote:
         "space9 transformed my learning with 24/7 support and great mentorship.",
@@ -1938,7 +1938,7 @@ const Gf = "/assets/review1-uMqQfu0V.jpeg",
     },
     {
       id: "2",
-      name: "John Frederick",
+      name: "Arjun Malhotra",
       role: "Cyber Security Analyst",
       quote:
         "Thanks to space9, I earned certifications and got a role in product management.",
@@ -1947,7 +1947,7 @@ const Gf = "/assets/review1-uMqQfu0V.jpeg",
     },
     {
       id: "3",
-      name: "Jeff Ngaruiya",
+      name: "Vihaan Sharma",
       role: "Cyber Security Professional",
       quote:
         "As a commerce student, space9's course gave me the data science skills I needed.",
@@ -1956,7 +1956,7 @@ const Gf = "/assets/review1-uMqQfu0V.jpeg",
     },
     {
       id: "4",
-      name: "Ikechukwu Obinwanne",
+      name: "Atharva Patil",
       role: "DevOps Engineer",
       quote:
         "With space9, I'm exploring tech advancements and thriving in data centers.",
@@ -1965,8 +1965,8 @@ const Gf = "/assets/review1-uMqQfu0V.jpeg",
     },
     {
       id: "5",
-      name: "Martin",
-      role: "Cybersecurity Professional",
+      name: "Sneha Kapoor",
+      role: "Data Analytics Professional",
       quote:
         "space9's intensive training and practical approach helped me transition successfully into cybersecurity.",
       videoUrl: "https://www.youtube.com/embed/OqiwqmLpum0",
@@ -4242,7 +4242,7 @@ const $i = [
       description:
         "This program focuses on building strong foundations in AI governance, risk, and compliance. You'll learn how AI systems are managed, how to identify risks, and how real-world organizations ensure ethical and secure AI usage.",
       icon: En,
-      image: "/images/AI & Data Science/AI Governance Program.webp",
+      image: "/images/AI & Data Science/AI Governance Program.jpg",
       syllabusUrl:
         "/pdfs/AI & Data Science/AI Governance Program_20260608_182117_0000.pdf",
       learningTools: [
@@ -4373,7 +4373,7 @@ const $i = [
       description:
         "This program covers the end-to-end design, construction, and management of scalable data pipelines and data warehouses using modern big data technologies.",
       icon: lt,
-      image: "/images/Network Engineer Program/Data Engineering Program.png",
+      image: "/images/Network Engineer Program/Data Engineering Program.jpg",
       syllabusUrl:
         "/pdfs/AI & Data Science/Data Science & Analytics Program_20260608_182020_0000.pdf",
       learningTools: [
@@ -5048,7 +5048,7 @@ const $i = [
       description:
         "This program focuses on building strong DevOps and cloud automation skills with practical exposure. You'll learn how modern deployment pipelines work, how to automate infrastructure, and how real-world DevOps environments are managed.",
       icon: Yt,
-      image: "/images/Cloud & DevOps/Cloud DevOps Engineer Program.webp",
+      image: "/images/Cloud & DevOps/Cloud DevOps Engineer Program.jpg",
       syllabusUrl:
         "/pdfs/Cloud Devops/Cloud DevOps Program_20260608_180140_0000.pdf",
       learningTools: [
@@ -5325,7 +5325,7 @@ const $i = [
       description:
         "This program focuses on building strong DevOps fundamentals with practical exposure. You'll learn how modern development and operations work together, how to automate workflows, and how real-world CI/CD pipelines are structured.",
       icon: On,
-      image: "/images/Cloud & DevOps/DevOps Engineer Program.webp",
+      image: "/images/Cloud & DevOps/DevOps Engineer Program.jpg",
       syllabusUrl:
         "/pdfs/Cloud Devops/DevOps Engineer Program _20260608_180019_0000.pdf",
       learningTools: [
@@ -5727,7 +5727,7 @@ const $i = [
         "This program focuses on building strong offensive security skills with real-world attack simulations. You'll learn how hackers think, identify vulnerabilities, and secure systems through practical penetration testing techniques.",
       icon: Ar,
       image:
-        "/images/Cyber security/Ethical Hacking & Penetration Testing Program.webp",
+        "/images/Cyber security/Ethical Hacking & Penetration Testing Program.jpg",
       syllabusUrl:
         "/pdfs/Cyber security/Ethical Hacking & Penetration Testing Program_20260608_175623_0000.pdf",
       learningTools: [
@@ -6463,7 +6463,7 @@ const $i = [
         "This program focuses on designing, implementing, and securing complex enterprise networks. You'll gain hands-on experience with next-generation firewalls, VPNs, IDS/IPS systems, and zero-trust network architecture.",
       icon: or,
       image:
-        "/images/Network Engineer Program/Network Security Engineer Program.png",
+        "/images/Network Engineer Program/Network Security Engineer Program.jpg",
       syllabusUrl:
         "/pdfs/Cyber security/Cloud Security Program_20260608_175653_0000.pdf",
       learningTools: [
@@ -6724,7 +6724,7 @@ const $i = [
       description:
         "This program doesn’t just teach theory. It trains you like a real SOC analyst, working on live attack scenarios, real tools, and real-time monitoring environments.",
       icon: Jt,
-      image: "/images/Job Ready Program/SOC Analyst Job Ready Program.webp",
+      image: "/images/Job Ready Program/SOC Analyst Job Ready Program.jpg",
       syllabusUrl:
         "/pdfs/Job Ready Program/SOC Job Ready Program_20260608_174839_0000.pdf",
       learningTools: [
@@ -6858,7 +6858,7 @@ const $i = [
       description:
         "This program goes beyond concepts, immersing you in real cloud engineering workflows, live deployments, and production-grade infrastructure environments.",
       icon: On,
-      image: "/images/Job Ready Program/Cloud Engineer Job Ready Program_.webp",
+      image: "/images/Job Ready Program/Cloud Engineer Job Ready Program_.jpg",
       syllabusUrl:
         "/pdfs/Job Ready Program/Cloud Engineer Job Ready Program_20260608_174904_0000.pdf",
       learningTools: [
@@ -7024,7 +7024,7 @@ const $i = [
       title: "Cyber Security Job Ready Program",
       category: "Job Ready Programs",
       description:
-        "Step into the role of a cybersecurity professional by working with real attack scenarios, security tools, and industry-level environments.",
+        "Step into the role of a Data Analytics Professional by working with real attack scenarios, security tools, and industry-level environments.",
       icon: Jt,
       image:
         "/images/Job Ready Program/Cyber Security Specialist Job Ready Program.webp",
@@ -7363,7 +7363,7 @@ const $i = [
         "Master project management through real-time collaboration, industry tools, and practical project execution strategies.",
       icon: Al,
       image:
-        "/images/Job Ready Program/Project Management Job Ready Program.webp",
+        "/images/Job Ready Program/Project Management Job Ready Program.jpg",
       syllabusUrl:
         "/pdfs/Job Ready Program/Project Management Job Ready Program_20260608_175026_0000.pdf",
       learningTools: [
@@ -7652,7 +7652,7 @@ const $i = [
       title: "Scrum Master Job Ready Program",
       category: "Job Ready Programs",
       icon: pn,
-      image: "/images/Job Ready Program/Scrum Master Job Ready Program.webp",
+      image: "/images/Job Ready Program/Scrum Master Job Ready Program.jpg",
       syllabusUrl:
         "/pdfs/Job Ready Program/Scrum Master Job Ready Program_20260608_175124_0000.pdf",
       description:
@@ -23125,7 +23125,7 @@ function _0() {
     ],
   });
 }
-const T0 = "/assets/logoComp-3SGmxOcP.png",
+const T0 = "/assets/logoComp-3SGmxOcP.jpg",
   M0 = ({ children: e, className: t = "" }) =>
     l.jsxs("div", {
       className: `relative overflow-hidden rounded-[32px] p-[2px] ${t}`,
@@ -23956,7 +23956,7 @@ function E0() {
     ],
   });
 }
-const O0 = "/assets/logo-Dlsnz2Ol.png";
+const O0 = "/assets/logo-Dlsnz2Ol.jpg";
 function L0() {
   const { ref: e, isVisible: t } = vr(0.05),
     n = [
