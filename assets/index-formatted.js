@@ -162,7 +162,7 @@ import {
     fetch(o.href, i);
   }
 })();
-const oi = "/assets/logoNav-1geMMrzP.jpg",
+const oi = "/assets/logoNav-1geMMrzP.png",
   wf = "modulepreload",
   xf = function (e) {
     return "/" + e;
@@ -1215,6 +1215,7 @@ function Nf() {
     { name: "About Us", path: "/about" },
     { name: "Contact", path: "/contact" },
     { name: "Terms & Conditions", path: "/terms" },
+    { name: "Blog", path: "/blog" },
   ];
   return l.jsxs(Q.nav, {
     initial: { y: -100 },
@@ -23125,7 +23126,7 @@ function _0() {
     ],
   });
 }
-const T0 = "/assets/logoComp-3SGmxOcP.jpg",
+const T0 = "/assets/logoComp-3SGmxOcP.png",
   M0 = ({ children: e, className: t = "" }) =>
     l.jsxs("div", {
       className: `relative overflow-hidden rounded-[32px] p-[2px] ${t}`,
@@ -23956,7 +23957,7 @@ function E0() {
     ],
   });
 }
-const O0 = "/assets/logo-Dlsnz2Ol.jpg";
+const O0 = "/assets/logo-Dlsnz2Ol.png";
 function L0() {
   const { ref: e, isVisible: t } = vr(0.05),
     n = [
@@ -24415,6 +24416,7 @@ function B0() {
     null
   );
 }
+
 const V0 = g.lazy(() =>
     An(
       () => import("./CoursesPage-DGNww11V.js"),
@@ -24445,69 +24447,22 @@ const V0 = g.lazy(() =>
       __vite__mapDeps([8, 1, 2, 3, 4]),
     ).then((e) => ({ default: e.TermsPage })),
   ),
-  G0 = g.lazy(() =>
-    An(
-      () => import("./JobApplicationSupportPage-CAC1JwTw.js"),
-      __vite__mapDeps([9, 1, 2, 3, 4]),
-    ).then((e) => ({ default: e.JobApplicationSupportPage })),
-  ),
   Z0 = g.lazy(() =>
     An(
       () => import("./CertificationSupportPage-DiIqqx9m.js"),
       __vite__mapDeps([10, 1, 2, 3, 4]),
     ).then((e) => ({ default: e.CertificationSupportPage })),
+  ),
+  B9 = g.lazy(() =>
+    import("./BlogPage-S9Space9.js").then((e) => ({
+      default: e.BlogPage,
+    })),
   );
-function J0() {
-  const { pathname: e } = fo();
-  return (
-    g.useEffect(() => {
-      window.scrollTo({ top: 0, behavior: "instant" });
-    }, [e]),
-    null
-  );
-}
-function K0() {
-  const e = fo();
-  return l.jsx(g.Suspense, {
-    fallback: null,
-    children: l.jsxs(Zd, {
-      location: e,
-      children: [
-        l.jsx(ft, { path: "/", element: l.jsx(z0, {}) }),
-        l.jsx(ft, { path: "/programs", element: l.jsx(V0, {}) }),
-        l.jsx(ft, { path: "/programs/:courseId", element: l.jsx($0, {}) }),
-        l.jsx(ft, {
-          path: "/courses",
-          element: l.jsx(Os, { to: "/programs", replace: !0 }),
-        }),
-        l.jsx(ft, {
-          path: "/courses/:courseId",
-          element: l.jsx(Os, { to: "/programs", replace: !0 }),
-        }),
-        l.jsx(ft, { path: "/job-application-support", element: l.jsx(G0, {}) }),
-        l.jsx(ft, { path: "/certification-support", element: l.jsx(Z0, {}) }),
-        l.jsx(ft, { path: "/about", element: l.jsx(W0, {}) }),
-        l.jsx(ft, { path: "/contact", element: l.jsx(U0, {}) }),
-        l.jsx(ft, { path: "/terms", element: l.jsx(H0, {}) }),
-        l.jsx(ft, { path: "/join/:bootcampId", element: l.jsx(B0, {}) }),
-      ],
-    }),
-  });
-}
-function q0() {
-  return l.jsx(Gd, {
-    children: l.jsxs(jf, { children: [l.jsx(J0, {}), l.jsx(K0, {})] }),
-  });
-}
-const ei = document.querySelector("link[rel~='icon']");
-if (ei) ((ei.href = oi), (ei.type = "image/png"));
-else {
-  const e = document.createElement("link");
+  
   ((e.rel = "icon"),
     (e.type = "image/png"),
     (e.href = oi),
     document.head.appendChild(e));
-}
 const Y0 = document.getElementById("root"),
   Q0 = Jd(Y0);
 Q0.render(l.jsx(q0, {}));
